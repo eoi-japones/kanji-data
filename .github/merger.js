@@ -126,6 +126,11 @@ async function acumularParaFichero(datos, tipo, entrada){
           d.version = "v1"
       break
 
+      case "ETAPA":
+          d.kind = "kanji.eoi/etapa"
+          d.version = "v1"
+      break
+
       case "ITER-YOMI":
           d.kind = "kanji.eoi/itinerario-yomi"
           d.version = "v1"
@@ -214,6 +219,7 @@ async function walk(dir){
           (dir == "kanas" || dir == "hiragana" || dir == "katakana") ? "KANA" :
           (dir == "palabras-kana") ? "PALABRA-KANA" :
           (dir == "itinerarios") ? "ITER" : 
+          (dir == "etapas") ? "ETAPA" :
           (dir == "itinerarios-yomi") ? "ITER-YOMI" : 
           (dir == "colaboradores") ? "COLABORADOR" : 
           (dir == "hints-kanji") ? "KANJI-HINT" : 

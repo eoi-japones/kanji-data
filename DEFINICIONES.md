@@ -113,6 +113,36 @@ Un lexicon es la **familia de palabras que comparten un kanji concreto**. Su pro
 - Una forma escrita ocupa **una sola fila**: si el diccionario la trae con varias lecturas, se conserva la de uso más frecuente y la forma no se repite dentro del lexicon.
 - Un lexicon convive con los `ejemplos` de los grupos yomi sin referenciarse mutuamente.
 
+## 7. Etapa
+
+Una etapa es una agrupación ordenada de grupos de kanji que funciona como unidad de
+estudio y de ritmo de la clase. Sustituye al Itinerario como agrupación de estudio en la
+aplicación; el Itinerario sigue existiendo como artefacto de datos.
+
+**Estructura:**
+- `id` (único en todo el sistema)
+- `nombre` (único también)
+- `descripción`
+- `orden` (entero positivo, único; fija la secuencia de estudio)
+- `iter` (array ordenado con los ids de los grupos)
+- `avatar` (objeto con `animal` y `fases`)
+
+**Validación semántica (obligatoria):**
+- Ningún grupo puede pertenecer a más de una etapa.
+- Dos etapas no pueden compartir `orden`.
+- Las fases del avatar son de tres a cinco, avanzan en grupos estudiados y la última exige
+  superar el examen de la etapa.
+
+**Almacenamiento:**
+- Carpeta: `meta-data/etapas/`
+- Nomenclatura: `<id>.yaml`
+- Esquema: `schemas/etapa.schema.json`
+
+**Fase**:
+Cada una de las formas del avatar de una etapa. Su `grupos` es la fracción de grupos de la
+etapa que el alumno debe haber marcado como estudiados para alcanzarla; la última añade
+`examen: true`. El avatar es de cada alumno: la clase comparte la etapa, no el avatar.
+
 
 ---
 

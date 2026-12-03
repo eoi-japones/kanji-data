@@ -1,0 +1,29 @@
+id: etapa-7
+nombre: "Acciones y oficios"
+descripcion: |
+  El movimiento, la fuerza, el fuego, el metal y la tecnología. La etapa lleva
+  los kanji del hacer al vocabulario de los oficios y de la producción.
+orden: 7
+iter:
+  - movimiento_1
+  - movimiento_2
+  - mano_1
+  - fuerza_1
+  - fuego_1
+  - metal_1
+  - tecnologia_1
+  - voz_1
+  - reino_1
+avatar:
+  animal: Cocodrilo
+  fases:
+    - nombre: Cría
+      simbolo: "🐊"
+      grupos: 0
+    - nombre: Cocodrilo
+      simbolo: "🐊"
+      grupos: 0.5
+    - nombre: Dragón de río
+      simbolo: "🐉"
+      grupos: 1
+      examen: true

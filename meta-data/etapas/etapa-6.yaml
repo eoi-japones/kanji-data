@@ -1,0 +1,34 @@
+id: etapa-6
+nombre: "Lugares y tránsito"
+descripcion: |
+  Dónde estamos y cómo nos movemos: lugares, puntos cardinales, espacios,
+  construcción, transporte, armas y frío. La etapa reúne el vocabulario del
+  entorno y del camino.
+orden: 6
+iter:
+  - lugares_1
+  - lugares_2
+  - lugares_3
+  - puntos_cardinales_1
+  - espacios_1
+  - construccion_1
+  - transporte_1
+  - utiles_armas_1
+  - espada_1
+  - frio_1
+avatar:
+  animal: Caballo
+  fases:
+    - nombre: Potro
+      simbolo: "🐴"
+      grupos: 0
+    - nombre: Caballo
+      simbolo: "🐎"
+      grupos: 0.34
+    - nombre: Caballo alado
+      simbolo: "🦄"
+      grupos: 0.67
+    - nombre: Pegaso
+      simbolo: "🦄"
+      grupos: 1
+      examen: true
