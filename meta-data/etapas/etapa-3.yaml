@@ -1,0 +1,34 @@
+id: etapa-3
+nombre: "El mundo natural"
+descripcion: |
+  El agua, la tierra, el clima y los animales. La etapa mantiene juntas las
+  series que el alumno reconoce por familias semánticas y prepara el léxico del
+  mundo físico.
+orden: 3
+iter:
+  - agua_1
+  - agua_2
+  - agua_3
+  - naturaleza_1
+  - tierra_1
+  - animales_1
+  - animales_2
+  - animales_3
+  - clima_1
+  - piedra_1
+avatar:
+  animal: Carpa
+  fases:
+    - nombre: Alevín
+      simbolo: "🐟"
+      grupos: 0
+    - nombre: Carpa joven
+      simbolo: "🐠"
+      grupos: 0.34
+    - nombre: Carpa adulta
+      simbolo: "🐡"
+      grupos: 0.67
+    - nombre: Dragón
+      simbolo: "🐉"
+      grupos: 1
+      examen: true

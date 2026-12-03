@@ -1,0 +1,35 @@
+id: etapa-1
+nombre: "El cuerpo y las personas"
+descripcion: |
+  La primera etapa reúne lo que el alumno necesita para hablar de sí mismo y de
+  los demás: el cuerpo, las personas, las posiciones y las medidas. Es la base
+  con la que la clase empieza a estudiar.
+orden: 1
+iter:
+  - partes_cuerpo_1
+  - partes_cuerpo_2
+  - partes_cuerpo_3
+  - partes_cuerpo_4
+  - partes_cuerpo_5
+  - personas_1
+  - personas_2
+  - personas_3
+  - personas_4
+  - personas_5
+  - posiciones_1
+avatar:
+  animal: Gato
+  fases:
+    - nombre: Gatito
+      simbolo: "🐱"
+      grupos: 0
+    - nombre: Gato
+      simbolo: "🐈"
+      grupos: 0.34
+    - nombre: Gato de dos colas
+      simbolo: "😼"
+      grupos: 0.67
+    - nombre: Bakeneko
+      simbolo: "🐈‍⬛"
+      grupos: 1
+      examen: true

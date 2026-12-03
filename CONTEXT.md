@@ -122,6 +122,14 @@ _Evitar_: secundario, soporte, invitado
 Una persona que contribuye al repositorio, con sus roles y su avatar.
 _Evitar_: miembro, autor, usuario
 
+**Etapa**:
+`DEFINICIONES.md`, sección 7. Agrupación ordenada de grupos que sustituye al Itinerario como unidad de estudio en la aplicación. Se numera por `orden`, no por el id.
+_Evitar_: tramo, nivel, itinerario, módulo
+
+**Fase**:
+Una de las formas del avatar de una etapa, definida en `DEFINICIONES.md`, sección 7. La etapa tiene de tres a cinco; la última exige el examen de la etapa.
+_Evitar_: etapa, nivel, evolución, estado
+
 ### Contenido derivado
 
 **Pista**:

@@ -1,0 +1,33 @@
+id: etapa-8
+nombre: "Mente y lenguaje"
+descripcion: |
+  La mente, las palabras y la noche. La etapa cierra el camino con el
+  vocabulario de lo que se piensa y se dice, incluida la serie completa de
+  palabras.
+orden: 8
+iter:
+  - mente_1
+  - mente_2
+  - mente_3
+  - palabras_1
+  - palabras_2
+  - palabras_3
+  - palabras_4
+  - noche_1
+  - noche_2
+avatar:
+  animal: Zorro
+  fases:
+    - nombre: Zorrito
+      simbolo: "🦊"
+      grupos: 0
+    - nombre: Zorro
+      simbolo: "🦊"
+      grupos: 0.34
+    - nombre: Zorro de tres colas
+      simbolo: "🦊"
+      grupos: 0.67
+    - nombre: Kitsune de nueve colas
+      simbolo: "🦊"
+      grupos: 1
+      examen: true

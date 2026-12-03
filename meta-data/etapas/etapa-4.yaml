@@ -1,0 +1,30 @@
+id: etapa-4
+nombre: "Campo y comida"
+descripcion: |
+  Lo que se cultiva, se compra y se come. La etapa agrupa las flores y verduras,
+  los cereales, la salud y los útiles del campo para sostener el léxico de la
+  vida diaria.
+orden: 4
+iter:
+  - flores_y_verduras_1
+  - flores_y_verduras_2
+  - cereales_1
+  - comer_beber_1
+  - de_compras_1
+  - salud_1
+  - bambu_1
+  - hilo_1
+  - ropa_1
+avatar:
+  animal: Ciervo
+  fases:
+    - nombre: Cervatillo
+      simbolo: "🦌"
+      grupos: 0
+    - nombre: Ciervo
+      simbolo: "🦌"
+      grupos: 0.5
+    - nombre: Kirin
+      simbolo: "🦄"
+      grupos: 1
+      examen: true

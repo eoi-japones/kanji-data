@@ -1,0 +1,30 @@
+id: etapa-5
+nombre: "Vida y cultura"
+descripcion: |
+  La escritura, la lectura, el estudio, la fiesta, el arte y la religión. La
+  etapa conecta los kanji de la vida cotidiana con la cultura que los explica.
+orden: 5
+iter:
+  - ropa_2
+  - fiesta_1
+  - colores_1
+  - arte_1
+  - religion_1
+  - historia_1
+  - escritura_1
+  - leer_1
+  - estudio_1
+  - estudio_2
+avatar:
+  animal: Búho
+  fases:
+    - nombre: Búho joven
+      simbolo: "🦉"
+      grupos: 0
+    - nombre: Búho sabio
+      simbolo: "🦉"
+      grupos: 0.5
+    - nombre: Búho ancestral
+      simbolo: "🦉"
+      grupos: 1
+      examen: true

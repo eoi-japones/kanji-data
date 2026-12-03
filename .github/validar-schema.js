@@ -9,6 +9,8 @@ const {validarGrupos} = require("./validar-grupos.js")
 
 const {validarItinerarios} = require("./validar-itinerarios.js")
 
+const {validarEtapas} = require("./validar-etapas.js")
+
 const {validarLexicones, validarMascarasYomi} = require("./validar-lexicones.js")
 
 const {validarPalabrasKana} = require("./validar-palabras-kana.js")
@@ -19,6 +21,7 @@ const kanaSchema = require("../schemas/kana.schema.json")
 const kanjiSchema = require("../schemas/kanji.schema.json")
 const grupoSchema = require("../schemas/grupo.schema.json")
 const itinerarioSchema = require("../schemas/itinerario.schema.json")
+const etapaSchema = require("../schemas/etapa.schema.json")
 const colaboradorSchema = require("../schemas/colaborador.schema.json")
 
 const grupoOnSchema = require("../schemas/grupo-on.schema.json")
@@ -44,6 +47,7 @@ const kanaValidation = Ajv.compile(kanaSchema)
 const kanjiValidation = Ajv.compile(kanjiSchema)
 const grupoValidation = Ajv.compile(grupoSchema)
 const itinerarioValidation = Ajv.compile(itinerarioSchema)
+const etapaValidation = Ajv.compile(etapaSchema)
 const colaboradorValidation = Ajv.compile(colaboradorSchema)
 const grupoOnValidation = Ajv.compile(grupoOnSchema)
 const kanjiHintValidation = Ajv.compile(kanjiHintSchema)
@@ -62,6 +66,7 @@ const clavesUnicas = {}
 const grupos = {}
 const gruposYomi = {}
 const itinerarios = {}
+const etapas = {}
 const lexicones = {}
 
 const guiones = {}
@@ -122,6 +127,12 @@ utiles.walk(dir = process.env["DATA_DIR"], processors).then(() => {
     )
 }).then(() => {
 
+    return validarEtapas(
+        etapas,
+        grupos
+    )
+}).then(() => {
+
     const errores = validarMascarasYomi(gruposYomi) + validarLexicones(lexicones, kanjisPorId) + validarPalabrasKana(palabrasKana) + validarKanas(kanas)
 
     if(errores != ""){
@@ -139,6 +150,7 @@ function determinarTipo(entrada){
         (dir == "grupos") ? "GRUPO" :
         (dir == "on") ? "GRUPO-ON" :
         (dir == "itinerarios") ? "ITER" : 
+        (dir == "etapas") ? "ETAPA" :
         (dir == "itinerarios-yomi") ? "ITER-YOMI" : 
         (dir == "colaboradores") ? "COLABORADOR" : 
         (dir == "hints-kanji") ? "KANJI-HINT" : 
@@ -212,6 +224,8 @@ function validarFichero(kanjiData, tipo, ruta){
                   
                       (tipo == "ITER") ? itinerarioValidation : 
                       
+                      (tipo == "ETAPA") ? etapaValidation :
+
                       (tipo == "ITER-YOMI") ? itinerarioValidation: 
 
                       (tipo == "KANJI-HINT") ? kanjiHintValidation :
@@ -253,6 +267,13 @@ function validarFichero(kanjiData, tipo, ruta){
   else if(tipo == "ITER"){
 
       itinerarios[kanjiData.id] = kanjiData
+
+      return
+
+  }
+  else if(tipo == "ETAPA"){
+
+      etapas[kanjiData.id] = kanjiData
 
       return
 

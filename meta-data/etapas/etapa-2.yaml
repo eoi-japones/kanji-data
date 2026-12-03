@@ -1,0 +1,31 @@
+id: etapa-2
+nombre: "Números, medidas y dinero"
+descripcion: |
+  Contar, medir y pagar. La etapa ordena las series de números, medidas y dinero
+  para que el alumno pueda cuantificar lo que ya sabe nombrar.
+orden: 2
+iter:
+  - numeros_1
+  - numeros_2
+  - medidas_1
+  - medidas_2
+  - medidas_3
+  - dinero_1
+  - dinero_2
+  - dinero_3
+avatar:
+  animal: Gallina
+  fases:
+    - nombre: Huevo
+      simbolo: "🥚"
+      grupos: 0
+    - nombre: Polluelo
+      simbolo: "🐣"
+      grupos: 0.34
+    - nombre: Gallina
+      simbolo: "🐔"
+      grupos: 0.67
+    - nombre: Fénix
+      simbolo: "🦅"
+      grupos: 1
+      examen: true

@@ -1,0 +1,77 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "Identificador de la etapa"
+      },
+
+      "nombre": {
+        "type": "string",
+        "description": "Nombre de la etapa"
+      },
+
+      "descripcion": {
+        "type": "string",
+        "description": "La descripción de la etapa"
+      },
+
+      "orden": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Posición de la etapa en la secuencia de estudio"
+      },
+
+      "iter": {
+        "type": "array",
+        "description": "ids de los grupos que forman parte de la etapa",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+
+      "avatar": {
+        "type": "object",
+        "description": "El animal de la etapa y sus fases de evolución",
+        "properties": {
+          "animal": {
+            "type": "string"
+          },
+          "fases": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 5,
+            "items": {
+              "type": "object",
+              "properties": {
+                "nombre": {
+                  "type": "string"
+                },
+                "simbolo": {
+                  "type": "string"
+                },
+                "grupos": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "examen": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false,
+              "required": ["nombre", "simbolo", "grupos"]
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": ["animal", "fases"]
+      }
+    },
+
+    "additionalProperties": false,
+
+    "required": ["id", "nombre", "orden", "iter", "avatar"]
+}
