@@ -5,12 +5,12 @@ palabras:
     tipo_lectura: kun
     significado: Tía
     mascara: '--.'
-    frase: (叔)母がケーキを焼きました。
+    frase: (叔)母さんがケーキを焼きました。
     traduccion: Mi tía horneó un bizcocho.
   - palabra: 叔父
     lectura: おじ
     tipo_lectura: kun
     significado: Tío
     mascara: '--.'
-    frase: (叔)父は北海道に住んでいます。
+    frase: (叔)父さんは北海道に住んでいます。
     traduccion: Mi tío vive en Hokkaido.
